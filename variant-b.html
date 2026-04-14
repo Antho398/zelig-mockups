@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zelig Wallet — Regatta Clarté</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FAF7F2; --navy:#0A1F3D; --mustard:#E8B339; --oxblood:#7A2E2E; }
+  body { background: var(--cream); color: var(--navy); font-family:'Inter',sans-serif; }
+  .serif { font-family:'Instrument Serif', serif; letter-spacing:-0.02em; font-weight: 400; }
+  .italic-serif { font-family:'Instrument Serif', serif; font-style: italic; font-weight: 400; }
+  .grain {
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(10,31,61,0.04) 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+  .btn-mustard {
+    background: var(--mustard);
+    color: var(--navy);
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+  .btn-mustard:hover { background:#d4a030; transform: translateY(-1px); }
+  .btn-navy {
+    background: var(--navy);
+    color: var(--cream);
+    transition: all 0.3s;
+  }
+  .btn-navy:hover { background:#1a3560; }
+  .btn-outline {
+    border: 1px solid var(--navy);
+    color: var(--navy);
+    transition: all 0.3s;
+  }
+  .btn-outline:hover { background: var(--navy); color: var(--cream); }
+  .divider {
+    border-top: 1px solid rgba(10,31,61,0.15);
+  }
+  .phone {
+    background: #0A1F3D;
+    border-radius: 40px;
+    padding: 8px;
+    box-shadow: 0 40px 80px -20px rgba(10,31,61,0.25);
+  }
+  .phone-screen {
+    background: #000;
+    border-radius: 32px;
+    aspect-ratio: 9/19;
+    position:relative;
+    overflow: hidden;
+  }
+  .nft-card {
+    background: linear-gradient(135deg, #3a0a4a, #7a1448 50%, #1a0a3a);
+    border-radius: 16px;
+  }
+  .line-illus { stroke: var(--navy); fill: none; stroke-width: 1.2; }
+</style>
+</head>
+<body class="grain">
+
+<!-- NAV -->
+<nav class="border-b border-[#0A1F3D]/10">
+<div class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between">
+  <div class="flex items-center gap-3">
+    <svg width="32" height="32" viewBox="0 0 32 32" class="line-illus" stroke-width="1.5">
+      <circle cx="16" cy="16" r="14"/>
+      <path d="M16 4 L18 16 L16 28 L14 16 Z" fill="#0A1F3D"/>
+      <path d="M4 16 L16 18 L28 16 L16 14 Z" fill="#0A1F3D" opacity="0.4"/>
+    </svg>
+    <span class="serif text-2xl">Zelig Wallet</span>
+  </div>
+  <div class="hidden md:flex items-center gap-10 text-sm">
+    <a href="#produit" class="hover:text-[#E8B339] transition">Produit</a>
+    <a href="#usages" class="hover:text-[#E8B339] transition">Usages</a>
+    <a href="#clients" class="hover:text-[#E8B339] transition">Clients</a>
+    <a href="#tarifs" class="hover:text-[#E8B339] transition">Tarifs</a>
+    <a href="#journal" class="hover:text-[#E8B339] transition">Journal</a>
+  </div>
+  <div class="flex items-center gap-4">
+    <button class="text-xs text-[#0A1F3D]/60 hover:text-[#0A1F3D]">FR / EN</button>
+    <a href="#cta" class="btn-mustard px-5 py-2.5 rounded-full text-sm">Demander une démo</a>
+  </div>
+</div>
+</nav>
+
+<!-- TOP BANNER -->
+<div class="bg-[#0A1F3D] text-[#FAF7F2] text-center py-2 text-xs tracking-widest uppercase">
+  ⚓ Nouveau · Intégration Polygon zkEVM — <a href="#" class="underline decoration-[#E8B339] underline-offset-2">Lire l'annonce</a>
+</div>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-8 py-20 md:py-32 grid md:grid-cols-12 gap-12 items-center">
+  <div class="md:col-span-7">
+    <div class="text-xs tracking-[0.3em] uppercase text-[#7A2E2E] mb-6">Vol. I · N°4 — Printemps 2026</div>
+    <h1 class="serif text-6xl md:text-8xl leading-[0.95] mb-8">
+      Votre <span class="italic-serif text-[#7A2E2E]">passeport</span><br>
+      nautique<br>
+      Web3.
+    </h1>
+    <p class="text-lg text-[#0A1F3D]/70 mb-10 max-w-lg leading-relaxed">
+      Zelig Wallet transforme ports, marinas et événements yachting en expériences numériques premium. Une collection d'NFT à votre nom. Un wallet à vos couleurs.
+    </p>
+    <div class="flex flex-wrap gap-4">
+      <a href="#cta" class="btn-mustard px-8 py-4 rounded-full text-sm uppercase tracking-widest">Créer ma collection</a>
+      <a href="#demo" class="btn-outline px-8 py-4 rounded-full text-sm uppercase tracking-widest">Voir la démo</a>
+    </div>
+    <div class="mt-12 flex items-center gap-6 text-xs text-[#0A1F3D]/50">
+      <div>— Ils nous suivent :</div>
+      <div class="serif text-xl text-[#0A1F3D]/80">Best of Yachting</div>
+      <div class="w-px h-6 bg-[#0A1F3D]/20"></div>
+      <div class="serif text-xl text-[#0A1F3D]/60">Port de Cannes</div>
+      <div class="w-px h-6 bg-[#0A1F3D]/20"></div>
+      <div class="serif text-xl text-[#0A1F3D]/80">Monaco YC</div>
+    </div>
+  </div>
+  <div class="md:col-span-5 flex justify-center relative">
+    <svg class="absolute -top-16 -left-8 w-40 h-40 line-illus" viewBox="0 0 100 100" stroke-width="0.8" opacity="0.35">
+      <path d="M50 10 L50 90 M10 50 L90 50 M20 20 L80 80 M80 20 L20 80"/>
+      <circle cx="50" cy="50" r="38"/>
+      <circle cx="50" cy="50" r="25"/>
+      <text x="50" y="8" text-anchor="middle" font-family="Instrument Serif" font-size="6" fill="#0A1F3D">N</text>
+      <text x="96" y="52" text-anchor="middle" font-family="Instrument Serif" font-size="6" fill="#0A1F3D">E</text>
+      <text x="50" y="98" text-anchor="middle" font-family="Instrument Serif" font-size="6" fill="#0A1F3D">S</text>
+      <text x="4" y="52" text-anchor="middle" font-family="Instrument Serif" font-size="6" fill="#0A1F3D">W</text>
+    </svg>
+    <div class="phone w-72">
+      <div class="phone-screen p-5 flex flex-col">
+        <div class="flex justify-between items-center mb-4">
+          <div class="w-7 h-7 rounded-full bg-white/10"></div>
+          <div class="text-[10px] text-white/40">14:32</div>
+          <div class="w-7 h-7 rounded-full border border-white/20"></div>
+        </div>
+        <div class="text-[10px] uppercase tracking-widest text-white/40 mb-1">Ma collection</div>
+        <h3 class="serif text-white text-xl mb-5">Best of Yachting</h3>
+        <div class="nft-card p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-[9px] uppercase tracking-widest text-white/60 mb-1">NFT #0142</div>
+            <div class="serif text-white text-lg leading-tight">Passeport<br>Méditerranée</div>
+          </div>
+          <div>
+            <div class="text-[9px] text-white/50 mb-2">CONNECT YOUR WALLET</div>
+            <button class="w-full py-2.5 rounded-full bg-[#E8B339] text-[#0A1F3D] text-xs font-semibold">Activer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-6xl mx-auto"></div>
+
+<!-- CHIFFRES -->
+<section class="max-w-7xl mx-auto px-8 py-24">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+    <div class="border-l border-[#0A1F3D]/20 pl-6">
+      <div class="serif text-7xl text-[#0A1F3D] leading-none mb-3">12<span class="text-[#7A2E2E]">+</span></div>
+      <div class="text-xs uppercase tracking-widest text-[#0A1F3D]/60">Ports connectés</div>
+    </div>
+    <div class="border-l border-[#0A1F3D]/20 pl-6">
+      <div class="serif text-7xl text-[#0A1F3D] leading-none mb-3">50<span class="text-3xl">k</span></div>
+      <div class="text-xs uppercase tracking-widest text-[#0A1F3D]/60">NFT mintés</div>
+    </div>
+    <div class="border-l border-[#0A1F3D]/20 pl-6">
+      <div class="serif text-7xl text-[#0A1F3D] leading-none mb-3">3</div>
+      <div class="text-xs uppercase tracking-widest text-[#0A1F3D]/60">Années d'expertise</div>
+    </div>
+    <div class="border-l border-[#0A1F3D]/20 pl-6">
+      <div class="serif text-7xl text-[#0A1F3D] leading-none mb-3">100<span class="text-3xl">%</span></div>
+      <div class="text-xs uppercase tracking-widest text-[#0A1F3D]/60">White-label</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-6xl mx-auto"></div>
+
+<!-- POUR QUI -->
+<section id="usages" class="max-w-7xl mx-auto px-8 py-24">
+  <div class="max-w-2xl mb-16">
+    <div class="text-xs tracking-[0.3em] uppercase text-[#7A2E2E] mb-4">Chapitre I</div>
+    <h2 class="serif text-5xl md:text-7xl leading-[1.05]">Pour qui navigue <span class="italic-serif">Zelig ?</span></h2>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-0 border border-[#0A1F3D]/15 rounded-3xl overflow-hidden">
+    <div class="p-10 border-r border-[#0A1F3D]/15">
+      <svg class="line-illus mb-8" width="60" height="60" viewBox="0 0 60 60" stroke-width="1.3">
+        <!-- Anchor -->
+        <circle cx="30" cy="12" r="5"/>
+        <line x1="30" y1="17" x2="30" y2="48"/>
+        <line x1="22" y1="25" x2="38" y2="25"/>
+        <path d="M15 40 Q30 55 45 40"/>
+      </svg>
+      <h3 class="serif text-3xl mb-3">Ports & Marinas</h3>
+      <p class="text-sm text-[#0A1F3D]/70 leading-relaxed mb-6">Distribuez des passeports numériques à vos plaisanciers. Remplacez les cartes plastique par des NFT soulbound infalsifiables.</p>
+      <a href="#" class="text-xs uppercase tracking-widest text-[#7A2E2E] hover:gap-2 inline-flex gap-1 transition-all">Lire le cas d'usage →</a>
+    </div>
+
+    <div class="p-10 border-r border-[#0A1F3D]/15 bg-[#E8B339]/10">
+      <svg class="line-illus mb-8" width="60" height="60" viewBox="0 0 60 60" stroke-width="1.3">
+        <!-- Ship wheel -->
+        <circle cx="30" cy="30" r="22"/>
+        <circle cx="30" cy="30" r="6"/>
+        <line x1="30" y1="8" x2="30" y2="22"/>
+        <line x1="30" y1="38" x2="30" y2="52"/>
+        <line x1="8" y1="30" x2="22" y2="30"/>
+        <line x1="38" y1="30" x2="52" y2="30"/>
+        <line x1="14.5" y1="14.5" x2="24" y2="24"/>
+        <line x1="45.5" y1="45.5" x2="36" y2="36"/>
+        <line x1="14.5" y1="45.5" x2="24" y2="36"/>
+        <line x1="45.5" y1="14.5" x2="36" y2="24"/>
+      </svg>
+      <h3 class="serif text-3xl mb-3">Événements yachting</h3>
+      <p class="text-sm text-[#0A1F3D]/70 leading-relaxed mb-6">Régates, salons, rallyes : remettez à chaque participant un billet-souvenir NFT qui authentifie sa présence et débloque des avantages.</p>
+      <a href="#" class="text-xs uppercase tracking-widest text-[#7A2E2E] hover:gap-2 inline-flex gap-1 transition-all">Lire le cas d'usage →</a>
+    </div>
+
+    <div class="p-10">
+      <svg class="line-illus mb-8" width="60" height="60" viewBox="0 0 60 60" stroke-width="1.3">
+        <!-- Flag -->
+        <line x1="12" y1="8" x2="12" y2="52"/>
+        <path d="M12 12 L44 12 L38 22 L44 32 L12 32 Z"/>
+        <line x1="8" y1="52" x2="20" y2="52"/>
+      </svg>
+      <h3 class="serif text-3xl mb-3">Partenaires nautiques</h3>
+      <p class="text-sm text-[#0A1F3D]/70 leading-relaxed mb-6">Shipchandlers, écoles de voile, concessionnaires : émettez des certifications, garanties et programmes de fidélité on-chain.</p>
+      <a href="#" class="text-xs uppercase tracking-widest text-[#7A2E2E] hover:gap-2 inline-flex gap-1 transition-all">Lire le cas d'usage →</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMMENT ÇA MARCHE -->
+<section id="produit" class="bg-[#0A1F3D] text-[#FAF7F2] py-32 my-12">
+  <div class="max-w-7xl mx-auto px-8">
+    <div class="max-w-2xl mb-16">
+      <div class="text-xs tracking-[0.3em] uppercase text-[#E8B339] mb-4">Chapitre II</div>
+      <h2 class="serif text-5xl md:text-7xl leading-[1.05]">De l'idée<br>au <span class="italic-serif text-[#E8B339]">mint</span>,<br>en 72 heures.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-12">
+      <div>
+        <div class="serif text-8xl text-[#E8B339] leading-none mb-6">01</div>
+        <h3 class="serif text-3xl mb-4">Déployez</h3>
+        <p class="text-sm text-white/70 leading-relaxed">Nom, symbole, artwork. Notre factory audité déploie votre smart contract ERC-721 sur Polygon en 2 minutes. Ownership transférable, royalties configurables.</p>
+      </div>
+      <div>
+        <div class="serif text-8xl text-[#E8B339] leading-none mb-6">02</div>
+        <h3 class="serif text-3xl mb-4">Distribuez</h3>
+        <p class="text-sm text-white/70 leading-relaxed">Claim par QR code, envoi batch, mint conditionnel. Vos clients reçoivent leur NFT sans jamais voir le mot "wallet". Expérience web2, transparence web3.</p>
+      </div>
+      <div>
+        <div class="serif text-8xl text-[#E8B339] leading-none mb-6">03</div>
+        <h3 class="serif text-3xl mb-4">Pilotez</h3>
+        <p class="text-sm text-white/70 leading-relaxed">Dashboard temps réel. Analytics d'engagement, exports CSV, webhooks Zapier. Intégrable à votre CRM existant. Données souveraines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section id="clients" class="max-w-5xl mx-auto px-8 py-32 text-center">
+  <div class="text-xs tracking-[0.3em] uppercase text-[#7A2E2E] mb-8">Journal de bord</div>
+  <blockquote class="italic-serif text-4xl md:text-5xl leading-[1.2] mb-10 text-[#0A1F3D]">
+    "Zelig nous a permis de matérialiser un programme de fidélité premium sans sacrifier notre image de marque. Nos capitaines parlent d'eux-mêmes de leur <em>passeport Best of Yachting</em>."
+  </blockquote>
+  <div class="flex items-center justify-center gap-4">
+    <div class="w-12 h-12 rounded-full bg-[#0A1F3D] text-[#E8B339] serif text-xl flex items-center justify-center">M</div>
+    <div class="text-left">
+      <div class="text-sm font-semibold">Marie Laurent</div>
+      <div class="text-xs text-[#0A1F3D]/60">Directrice Marketing, Best of Yachting</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider max-w-6xl mx-auto"></div>
+
+<!-- CLIENTS GRID -->
+<section class="max-w-7xl mx-auto px-8 py-24">
+  <div class="text-center text-xs tracking-[0.3em] uppercase text-[#0A1F3D]/50 mb-12">— Ils nous font confiance —</div>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+    <div class="aspect-square border border-[#0A1F3D]/15 rounded-2xl flex flex-col items-center justify-center hover:border-[#E8B339] transition">
+      <svg width="50" height="50" viewBox="0 0 60 60" class="line-illus mb-3" stroke-width="1.5">
+        <circle cx="30" cy="12" r="5"/>
+        <line x1="30" y1="17" x2="30" y2="48"/>
+        <line x1="22" y1="25" x2="38" y2="25"/>
+        <path d="M15 40 Q30 55 45 40"/>
+      </svg>
+      <div class="serif">Best of Yachting</div>
+    </div>
+    <div class="aspect-square border border-[#0A1F3D]/15 rounded-2xl flex flex-col items-center justify-center hover:border-[#E8B339] transition">
+      <div class="serif text-2xl mb-2">PC</div>
+      <div class="text-xs tracking-widest uppercase text-[#0A1F3D]/60">Port de Cannes</div>
+    </div>
+    <div class="aspect-square border border-[#0A1F3D]/15 rounded-2xl flex flex-col items-center justify-center hover:border-[#E8B339] transition">
+      <div class="serif text-2xl mb-2">MR</div>
+      <div class="text-xs tracking-widest uppercase text-[#0A1F3D]/60">Marina Riviera</div>
+    </div>
+    <div class="aspect-square border border-[#0A1F3D]/15 rounded-2xl flex flex-col items-center justify-center hover:border-[#E8B339] transition">
+      <div class="serif text-2xl mb-2">MYC</div>
+      <div class="text-xs tracking-widest uppercase text-[#0A1F3D]/60">Monaco Yacht Club</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta" class="max-w-7xl mx-auto px-8 py-24">
+  <div class="bg-[#E8B339] rounded-[40px] p-16 md:p-20 relative overflow-hidden">
+    <svg class="absolute -right-16 -bottom-16 w-80 h-80 opacity-20" viewBox="0 0 100 100" fill="none" stroke="#0A1F3D" stroke-width="0.8">
+      <circle cx="50" cy="50" r="48"/>
+      <circle cx="50" cy="50" r="36"/>
+      <circle cx="50" cy="50" r="24"/>
+      <path d="M50 2 L52 50 L50 98 L48 50 Z" fill="#0A1F3D" opacity="0.4"/>
+      <path d="M2 50 L50 52 L98 50 L50 48 Z" fill="#0A1F3D" opacity="0.4"/>
+    </svg>
+    <div class="relative z-10 max-w-2xl">
+      <div class="text-xs tracking-[0.3em] uppercase text-[#0A1F3D]/80 mb-6">Prêt à lever l'ancre ?</div>
+      <h2 class="serif text-5xl md:text-7xl leading-[1.05] text-[#0A1F3D] mb-8">
+        Embarquez<br>
+        <span class="italic-serif">dès aujourd'hui.</span>
+      </h2>
+      <p class="text-[#0A1F3D]/80 text-lg mb-10 max-w-lg">Démarrage gratuit jusqu'à 100 NFT. Sans carte bancaire. Déploiement en 15 minutes.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#" class="btn-navy px-8 py-4 rounded-full text-sm uppercase tracking-widest">Créer ma collection</a>
+        <a href="#" class="px-8 py-4 rounded-full text-sm uppercase tracking-widest border border-[#0A1F3D] text-[#0A1F3D] hover:bg-[#0A1F3D] hover:text-[#E8B339] transition">Parler à un humain</a>
+      </div>
+      <div class="mt-10 flex flex-wrap gap-3">
+        <a href="#" class="flex items-center gap-3 px-5 py-3 rounded-2xl bg-[#0A1F3D] text-[#FAF7F2]">
+          <svg width="20" height="20" fill="#FAF7F2" viewBox="0 0 384 512"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <div class="text-left"><div class="text-[9px]">Télécharger</div><div class="text-xs font-semibold">App Store</div></div>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-5 py-3 rounded-2xl bg-[#0A1F3D] text-[#FAF7F2]">
+          <svg width="20" height="20" fill="#FAF7F2" viewBox="0 0 512 512"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"/></svg>
+          <div class="text-left"><div class="text-[9px]">Disponible sur</div><div class="text-xs font-semibold">Google Play</div></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-[#0A1F3D]/15 mt-20">
+  <div class="max-w-7xl mx-auto px-8 py-16 grid md:grid-cols-5 gap-8 text-sm">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-3 mb-4">
+        <svg width="28" height="28" viewBox="0 0 32 32" class="line-illus" stroke-width="1.5">
+          <circle cx="16" cy="16" r="14"/>
+          <path d="M16 4 L18 16 L16 28 L14 16 Z" fill="#0A1F3D"/>
+        </svg>
+        <span class="serif text-2xl">Zelig Wallet</span>
+      </div>
+      <p class="text-[#0A1F3D]/60 max-w-xs">Le wallet Web3 white-label de l'écosystème nautique. Fait à Cannes, depuis 2022.</p>
+    </div>
+    <div>
+      <div class="text-[#0A1F3D]/40 text-xs uppercase tracking-widest mb-4">Produit</div>
+      <ul class="space-y-2"><li><a href="#">Fonctionnalités</a></li><li><a href="#">Tarifs</a></li><li><a href="#">Doc</a></li></ul>
+    </div>
+    <div>
+      <div class="text-[#0A1F3D]/40 text-xs uppercase tracking-widest mb-4">Société</div>
+      <ul class="space-y-2"><li><a href="#">À propos</a></li><li><a href="#">Clients</a></li><li><a href="#">Journal</a></li></ul>
+    </div>
+    <div>
+      <div class="text-[#0A1F3D]/40 text-xs uppercase tracking-widest mb-4">Légal</div>
+      <ul class="space-y-2"><li><a href="#">CGU</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li></ul>
+    </div>
+  </div>
+  <div class="border-t border-[#0A1F3D]/10 text-center py-6 text-xs text-[#0A1F3D]/50">© 2026 Zelig Wallet · Tous droits réservés</div>
+</footer>
+
+</body>
+</html>

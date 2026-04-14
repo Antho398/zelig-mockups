@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zelig Wallet — 4 propositions de refonte</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Inter', sans-serif; background: #0a0a0a; color: #fff; }
+  .serif { font-family: 'Instrument Serif', serif; }
+  .variant-card {
+    transition: all 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .variant-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255,255,255,0.3);
+  }
+  iframe {
+    pointer-events: none;
+    transform: scale(0.35);
+    transform-origin: top left;
+    width: 285%;
+    height: 285%;
+    border: 0;
+    background: white;
+  }
+  .preview-frame {
+    aspect-ratio: 16/10;
+    overflow: hidden;
+    border-radius: 12px;
+    position: relative;
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+
+<header class="max-w-7xl mx-auto px-8 py-12 border-b border-white/10">
+  <div class="flex items-center justify-between mb-8">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full border border-[#F4C542]/40 bg-[#F4C542]/10 flex items-center justify-center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F4C542"><path d="M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z"/></svg>
+      </div>
+      <span class="serif text-2xl">Zelig Wallet</span>
+      <span class="text-xs text-white/40 mono ml-2">— 4 propositions de refonte</span>
+    </div>
+    <a href="https://www.zeligwallet.com/" target="_blank" class="text-xs text-white/60 hover:text-white underline underline-offset-4">↗ Voir le site actuel</a>
+  </div>
+  <h1 class="serif text-5xl md:text-7xl leading-[1] mb-6">Choisissez votre <em>horizon</em>.</h1>
+  <p class="text-lg text-white/60 max-w-2xl">Quatre directions visuelles pour la landing zeligwallet.com. Chaque variante conserve l'ADN du projet (bleu nuit, accent jaune, mockup iPhone, esprit nautique, white-label) mais pousse un parti-pris différent. Cliquez pour explorer en plein écran.</p>
+</header>
+
+<main class="max-w-7xl mx-auto px-8 py-16 grid md:grid-cols-2 gap-8">
+
+  <!-- A -->
+  <a href="variant-a.html" class="variant-card rounded-3xl overflow-hidden bg-white/5 block">
+    <div class="preview-frame">
+      <iframe src="variant-a.html" loading="lazy"></iframe>
+    </div>
+    <div class="p-8">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="serif text-5xl text-[#F4C542]">A</span>
+        <div>
+          <h2 class="serif text-3xl">Nocturne Maritime</h2>
+          <div class="text-xs text-white/50 uppercase tracking-widest">Dark · Éditorial · Premium</div>
+        </div>
+      </div>
+      <p class="text-sm text-white/70 leading-relaxed mb-4">
+        Évolution premium du dark actuel. Bleu nuit profond étoilé, accents dorés, glassmorphism subtil. Typographie serif éditoriale (Fraunces) pour les titres. Feel yacht de nuit sous les étoiles.
+      </p>
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Dark mode</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Serif hero</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Glass cards</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Luxe</span>
+      </div>
+      <div class="text-[#F4C542] text-sm inline-flex items-center gap-2 group">Ouvrir en plein écran <span class="transition group-hover:translate-x-1">→</span></div>
+    </div>
+  </a>
+
+  <!-- B -->
+  <a href="variant-b.html" class="variant-card rounded-3xl overflow-hidden bg-white/5 block">
+    <div class="preview-frame">
+      <iframe src="variant-b.html" loading="lazy"></iframe>
+    </div>
+    <div class="p-8">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="serif text-5xl text-[#E8B339]">B</span>
+        <div>
+          <h2 class="serif text-3xl">Regatta Clarté</h2>
+          <div class="text-xs text-white/50 uppercase tracking-widest">Light · Magazine · Hermès</div>
+        </div>
+      </div>
+      <p class="text-sm text-white/70 leading-relaxed mb-4">
+        Inversion complète : fond crème éclatant, bleu marine dominant, illustrations trait-fin nautiques. Grid éditorial type magazine yachting. Feel Hermès / Ralph Lauren Yacht Club. Premium clean intemporel.
+      </p>
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Light mode</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Éditorial</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Line illustrations</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Intemporel</span>
+      </div>
+      <div class="text-[#E8B339] text-sm inline-flex items-center gap-2 group">Ouvrir en plein écran <span class="transition group-hover:translate-x-1">→</span></div>
+    </div>
+  </a>
+
+  <!-- C -->
+  <a href="variant-c.html" class="variant-card rounded-3xl overflow-hidden bg-white/5 block">
+    <div class="preview-frame">
+      <iframe src="variant-c.html" loading="lazy"></iframe>
+    </div>
+    <div class="p-8">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="serif text-5xl text-[#7A2E2E]">C</span>
+        <div>
+          <h2 class="serif text-3xl">Captain's Deck</h2>
+          <div class="text-xs text-white/50 uppercase tracking-widest">Craft · Passeport · Collector</div>
+        </div>
+      </div>
+      <p class="text-sm text-white/70 leading-relaxed mb-4">
+        Asymétrique bold. Hero split 60/40 avec titre gigantesque + cartes NFT empilées comme passeports / billets / certificats. Textures parchemin, tampons oxblood, mono pour les détails techniques. Feel craft / New Yorker / Criterion Collection.
+      </p>
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Asymétrique</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Parchemin</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Collector cards</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Éditorial bold</span>
+      </div>
+      <div class="text-[#7A2E2E] text-sm inline-flex items-center gap-2 group">Ouvrir en plein écran <span class="transition group-hover:translate-x-1">→</span></div>
+    </div>
+  </a>
+
+  <!-- D -->
+  <a href="variant-d.html" class="variant-card rounded-3xl overflow-hidden bg-white/5 block">
+    <div class="preview-frame">
+      <iframe src="variant-d.html" loading="lazy"></iframe>
+    </div>
+    <div class="p-8">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="serif text-5xl text-[#FFD60A]">D</span>
+        <div>
+          <h2 class="serif text-3xl">Horizon</h2>
+          <div class="text-xs text-white/50 uppercase tracking-widest">Tech · Linear · Vercel-style</div>
+        </div>
+      </div>
+      <p class="text-sm text-white/70 leading-relaxed mb-4">
+        Tech premium moderne. Dégradé horizon nuit → océan → crème sur toute la page. Rideaux horizontaux, chips mono, code blocks, dashboard preview. Feel Linear / Vercel / Stripe appliqué au nautique. Pour scaler SaaS.
+      </p>
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Tech SaaS</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Dégradé horizon</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Dashboard preview</span>
+        <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full border border-white/20 text-white/70">Dev-friendly</span>
+      </div>
+      <div class="text-[#FFD60A] text-sm inline-flex items-center gap-2 group">Ouvrir en plein écran <span class="transition group-hover:translate-x-1">→</span></div>
+    </div>
+  </a>
+
+</main>
+
+<footer class="max-w-7xl mx-auto px-8 py-12 border-t border-white/10 text-center text-xs text-white/40">
+  Maquettes statiques · Contenu préservé du site actuel (palette, mockup iPhone, Best of Yachting, esprit nautique white-label)
+</footer>
+
+</body>
+</html>
